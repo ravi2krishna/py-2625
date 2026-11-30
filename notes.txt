@@ -715,3 +715,120 @@ Class - 5
             -> Syntax 
                 
                 value_if_true if condition else value_if_false 
+
+
+Class - 6
+==========
+
+    -> Conditional Structures (Decision Making Statements) 
+
+        -> elif ladder 
+
+            -> elif is keyword that stands for else if 
+
+            -> It is used in conditional statements to check "multiple conditions"
+
+            -> Syntax
+
+                if condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                else:
+                    statements
+
+
+        -> match case 
+
+            -> The match case is used for Pattern Matching 
+
+            -> In Other Language We Got switch case for same purpose 
+
+            -> Syntax 
+
+                match expression:
+                    case pattern_1:
+                        # code to execute
+                    case pattern_2:
+                        # code to execute
+                    case pattern_3:
+                        # code to execute
+                    .
+                    .
+                    .
+                    case _:
+                        # default code to execute
+
+        -> NOTE: Use match case when:
+
+            -> You are comparing one variable, Against fixed constant values
+
+            -> Like 
+
+                -> Menu Options 
+                -> Months 
+                -> Roles 
+
+        -> NOTE: Use elif when: 
+        
+            -> you are checking conditions 
+
+            -> Like 
+
+                -> Age >= 18 
+                -> Marks >= 90
+                -> Salary >= 35000
+
+
+    -> Nested Conditionals 
+
+        -> Conditionals Inside Conditionals 
+
+        -> Here inner condition is only checked if the outer condition is true. 
+
+    -> NOTE: Work On "conditionals_tasks.md" file which you can access from GitHub Link 
+
+        -> https://github.com/ravi2krishna/py-2625/tree/main/05_control_stmts
+
+
+    
+    -> Looping Structures (Iteration Statements) (Repetition)
+
+        -> Loops in Python are used to "repeatedly" execute a block of code 
+        until a specific condition is met or for each item in a sequence.
+
+            -> Repeatedly execute a block of code until a specific condition is met
+
+                -> Every Month Last 3 Days Send SMS / Email Remainder 
+                To Customer About EMI Repayment, Till Loan is closed 
+
+            -> Repeatedly execute a block of code for each item in a sequence 
+
+                -> You Have Product Catalog With 15k Products (Ecommerce Platform)
+
+                    -> Apply Discount Of 250 On Every In Platform
+
+                    -> Original Price - Discount = Actual Price To Sell
+
+        -> We Have "while" and "for" loops in Looping Structures
+
+
+        -> while loop 
+
+            -> while loops execute a block of code repeatedly 
+            as long as a specified condition remains True
+
+            -> Syntax
+
+                while condition:
+                    block of code to repeat
+
+            -> NOTE: We use while loop, when we don't know number of
+            Iterations/Repetitions in advance
+

@@ -113,3 +113,68 @@ print("========================")
 # value_if_true if condition else value_if_false 
 age = int(input("Enter Your Age: "))
 print(f"You Can Vote" if age >= 18 else f"You Cannot Vote, You Are Just {age}" )
+
+print("========================")
+
+# Say We Want To Check if Student Passed Or Failed (Pass Mean Above 35 Marks)
+marks = int(input("Enter Your Marks To Check Passed / Failed: "))
+if marks >= 35:
+    print("Passed")
+else:
+    print("Failed")
+    
+print("========================")
+
+# elif ladder    
+
+# Check for Grades 
+# 90 and above - A Grade
+# 75 and above but below 90 - B Grade
+# 60 and above but below 75 - C Grade
+# 60 and above but below 50 - D Grade
+# 35 and above but below 50 - E Grade
+# Below 35 Failed 
+
+marks = int(input("Enter Your Marks To Check Grade: "))
+if marks >= 90:
+    print("A Grade")
+elif marks >= 75:
+    print("B Grade")
+elif marks >= 60:
+    print("C Grade")
+elif marks >= 50:
+    print("D Grade")
+elif marks >= 35:
+    print("E Grade")
+else:
+    print("Failed")
+
+print("========================")
+
+# match case
+
+choice = int(input("Enter Your Choice Of Food: "))
+match choice:
+    case 1:
+        print("Burger Ordered")
+    case 2:
+        print("Pizza Ordered")
+    case 3:
+        print("Pasta Ordered")
+    case _:
+        print("Only Burger - Pizza - Pasta Available")
+            
+print("========================")
+
+choice = input("Enter Your Role: ")
+match choice:
+    case "admin":
+        print("You Have Full Access")
+    case "student":
+        print("You Have Read Only Access")
+    case "trainer":
+        print("You Have Read & Write Access")
+    case _:
+        print("NO ACCESS - Unknown User")
+            
+print("========================")
