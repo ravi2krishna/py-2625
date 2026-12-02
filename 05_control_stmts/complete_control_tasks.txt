@@ -1,0 +1,30 @@
+# Using All Control Structures 
+
+# Simulate Real World Functionality 
+Bank Logins / ATM Withdraw / Authentication etc 
+
+# The User Will Be Given Maximum Of 3 Attempts To Login Correctly 
+
+# Net Bank Login / ATM PIN / OTP 
+
+# Assume Correct ATM PIN Is Stored For Comparison 
+
+# If The PIN Given Is Not 4 Digit Number 
+
+    -> Transaction Failed
+
+    -> Reduce Attempt 
+
+# If The PIN Given Is 4 Digit Number and Is Incorrect 
+
+    -> Transaction Failed
+
+    -> Reduce Attempt 
+
+# If The PIN Given Is 4 Digit Number and Is Correct 
+
+    -> Transaction Success 
+
+# After 3 Unsuccessful Attempts, Display 
+
+    -> Maximum Attempts Reached, Try After 24 Hours 

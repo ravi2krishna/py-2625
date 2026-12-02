@@ -832,3 +832,60 @@ Class - 6
             -> NOTE: We use while loop, when we don't know number of
             Iterations/Repetitions in advance
 
+
+Class - 7
+==========
+
+    -> for loop 
+
+        -> for loop is used to "iterate over a sequence" 
+        (like a list, tuple, string, or range) 
+
+        -> NOTE: For loop executes a block of code once, for each item in the sequence. 
+
+        -> Syntax
+
+                for variable_name in sequence:
+                    block of code to repeat  
+
+        -> NOTE: We use for loop, when we know number of
+        Iterations/Repetitions in advance
+
+    
+    -> range() function
+
+        -> The range() function in Python generates a sequence of numbers. 
+        It is commonly used for iterations in for loop.
+
+        -> Syntax 
+
+            range(start, stop, step)
+                -> start default is 0 (included) (inclusive)
+                -> stop at this value (excluded) (exclusive)
+                -> step is increment (default step is 1)
+
+    -> Nested Loops 
+
+        -> Loops Inside Loops 
+
+        -> When You Want To Do Multiple Layers Of Iteration We Need Nested Loops 
+
+
+    -> Branching Structures (Jump Statements)
+
+        -> Used Within Loops, For Controlling Flow Of Execution 
+
+            -> Allows You To Exit The Loops Early 
+
+            -> Allows You To Skip The Iteration In Loop 
+
+                -> break: Allows You To Exit The Loops Early 
+
+                -> continue: Allows You To Skip The Iteration In Loop 
+
+                -> pass: acts as a place holder, does nothing  
+
+
+        -> NOTE: Work On "loops_tasks.md" file which you can access from GitHub Link 
+
+            -> https://github.com/ravi2krishna/py-2625/tree/main/05_control_stmts
