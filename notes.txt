@@ -889,3 +889,97 @@ Class - 7
         -> NOTE: Work On "loops_tasks.md" file which you can access from GitHub Link 
 
             -> https://github.com/ravi2krishna/py-2625/tree/main/05_control_stmts
+
+
+Class - 8
+==========
+
+    -> Strings 
+
+        -> Strings Are One Of The Most Widely Used Data types
+        in any programming language 
+
+        -> User Registration / Login
+
+            -> First Name
+            -> Last Name
+            -> Email 
+            -> Passwords
+
+            -> https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjGQKCeyqUf4esxgjWX24QAofs3zkkduDKyvBk1wbHFWuotxy41Fe9Iw8&s=10
+
+        -> In Python String Is a "Sequence Of Characters" 
+
+        -> Syntax For Strings 
+
+            -> Strings Can Be Enclosed In ' ' or " " or """ """ or ''' ''' 
+
+            -> Single Line Strings: Use ' ' or " " 
+
+            -> Multi Line Strings: Use """ """ or ''' ''' 
+
+        
+        -> Rules 
+
+            -> When you use single quote in a string, enclose them in double quotes 
+            -> When you use double quote in a string, enclose them in single quotes     
+            -> When you use both double quote quote and single in a string, 
+            enclose them in triple single quotes / triple double quotes      
+
+
+        -> Accessing Strings 
+
+            -> Indexing 
+
+                -> Indexing In Python Allows Access To Individual Characters 
+                In Strings, Using Their Position, Known As "Index"
+
+                -> Python Uses Zero Based Indexing, Meaning First Character is at index 0,
+                second is at index 1, third is at index 2 and so on 
+
+                -> Syntax 
+
+                    -> print(string[index])
+
+            -> Positive Indexing:
+            Starts from the beginning of the string.
+            The index of the first character is 0.
+
+            -> Negative Indexing:
+            Starts from the end of the string.
+            The index of the last character is -1.
+
+                0   1 2  3  4  5
+                p   y t  h  o  n
+                -6 -5 -4 -3 -2 -1    
+
+        -> NOTE: If index is out of range, we get index error 
+
+
+        -> Slicing 
+
+            -> Slicing In Python is a Method For "Extracting Portion Of String"
+            (Sub String), It Uses slice operator[] with indices 
+
+            -> Syntax 
+
+                string[start:end:step]
+
+                -> start (optional): The index where the slice begins (inclusive). 
+                    If omitted, it defaults to 0 (the beginning of the string).
+                -> end (optional): The index where the slice ends (exclusive). 
+                    The character at this index is not included. 
+                    If omitted, it defaults to the length of the string (the end of the string).
+                -> step (optional): The increment between each index during slicing. 
+                    If omitted, it defaults to 1. 
+                    A negative step value can be used to slice in reverse.
+
+            -> Earlier We Used range(start,stop,step)
+
+            -> NOTE: len() functions, give length of the object 
+
+            -> NOTE: In Future When Working With Lists and Tuples, 
+            Indexing and Slicing Rules Are Same As Strings 
+
+            
+
