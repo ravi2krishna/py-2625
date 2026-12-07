@@ -121,3 +121,26 @@ print(text[1:3:1]) # yt
 print(text[-4:-1:1]) # tho 
 print(text[-4:-1:-1]) # 
 print(text[-4:-6:-1]) # ty
+
+# String Repetition 
+laugh = "Haha"
+print(laugh)
+
+hard_laugh = laugh * 5
+print(hard_laugh)
+
+# String Immutability 
+greet = "hi"
+print(greet)
+
+print(greet[0]) # h -> H 
+# greet[0] = 'H'
+# print(greet[0]) # h -> H # TypeError: 'str' object does not support item assignment
+
+# List Is Mutable Datatype 
+greet = ['h','i']
+print(greet[0])
+greet[0] = 'H'
+print(greet[0]) 
+
+

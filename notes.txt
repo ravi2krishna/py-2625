@@ -982,4 +982,41 @@ Class - 8
             Indexing and Slicing Rules Are Same As Strings 
 
             
+Class - 9
+==========
 
+    -> String Concatenation
+
+        -> Joining strings Using "+" Operator 
+
+    -> Formatted String Literals (f-strings)
+
+        -> Using Interpolation {} using f 
+
+    -> String Repetition 
+
+        -> Repeat Strings Using "*" Operator
+
+    -> String Immutability 
+
+        -> Immutability means cannot be modified or changed
+
+        -> Strings are Immutable in nature, meaning strings cannot be modified 
+
+    
+    -> String Methods 
+
+        -> String methods in Python are built-in methods that operate on string objects
+        allowing you to perform 
+
+            -> Manipulations 
+
+            -> Transformation 
+
+            -> Validations 
+
+        -> NOTE: It is important to note that strings in Python are immutable, 
+        meaning these methods do not modify the original string but 
+        instead return a new string with the applied changes.
+
+            -> https://docs.python.org/3/library/stdtypes.html#string-methods
