@@ -1020,3 +1020,63 @@ Class - 9
         instead return a new string with the applied changes.
 
             -> https://docs.python.org/3/library/stdtypes.html#string-methods
+
+            
+Class - 10
+==========
+
+    -> Python Provides Following Classes To Work With Complex Data Types 
+
+        -> List 
+
+        -> Tuple
+
+        -> Dictionary
+
+        -> Set 
+
+    
+    -> Lists 
+
+        -> List is a data structure which allows you to "Store Multiple Values"
+        in a single variable, each value is separated with ,
+
+        -> Lists are represented using [] or using "list" class 
+
+    
+    -> Accessing Data In Lists
+
+        -> Like in Strings, we have index concept in lists too 
+
+        -> Index starts from Zero 
+
+        -> Supports Both Positive and Negative Index 
+
+        -> Slicing is same as Strings 
+
+        -> Loops we can Apply 
+
+        -> Operators we can Apply 
+
+        -> Conditionals we can Apply 
+
+        -> Duplicates Allowed 
+
+        -> Insertion Order Preserved 
+    
+    
+        -> NOTE: We have dir() function, which lets you know 
+        what Operations you can do with a specific type of data 
+
+
+        -> List Characteristics 
+
+            -> Mutable: Lists Are Mutable 
+
+            -> Order: Lists Order Preserved 
+
+            -> Duplicates: Lists Allows Duplicates 
+
+         
+
+
