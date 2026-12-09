@@ -81,3 +81,14 @@ data = [10,20,30,40,50]
 print(data)
 backup = data.copy()
 print(backup)
+
+# Requirement, Store Multiple Employee PAN ID's 
+pan_ids = ["ABCDE1234A","ABCDE1234B","ABCDE1234C","ABCDE1234D"]
+print(pan_ids)
+
+pan_ids[0] = "ABCDE1234Z"
+print(pan_ids)
+
+pan_ids = ["ABCDE1234A","ABCDE1234B","ABCDE1234B","ABCDE1234B"]
+print(pan_ids)
+
