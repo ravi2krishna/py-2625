@@ -1149,3 +1149,43 @@ Class - 11
 
         -> https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSib6nLERnnqTxvDUQa5l1ykY9tHPi8c9mWOQV2nwnRl0vXzj01vhWtr-o&s=10
 
+
+Class - 12
+==========
+
+    -> Dictionaries Continued 
+
+    -> Accessing Data In Dictionaries
+
+        -> Like in Strings, we DON'T have index concept in Dictionaries
+
+            -> NO Supports For Positive and Negative Index 
+
+            -> NO Supports For Slicing 
+
+        -> Loops we can Apply 
+
+        -> Operators we can Apply 
+
+        -> Conditionals we can Apply 
+
+        -> Duplicates Allowed (*)
+
+            -> Values Can be Duplicated 
+
+            -> Keys Should Be Unique, If Try Adding Duplicate Keys, they will override 
+
+            -> NOTE: Dictionaries keys can be immutable objects only, but values can be any object 
+
+        -> Insertion Order Preserved 
+
+    
+    -> Dictionaries Characteristics 
+
+        -> Mutable: Dictionaries are Mutable in nature 
+
+        -> Order: Dictionaries Order Preserved 
+
+        -> Duplicates: Dictionaries Allows Duplicates for Values no restrictions,
+        but for keys only unique keys allowed, latest will override previous 
+
