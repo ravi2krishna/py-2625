@@ -1836,3 +1836,78 @@ Class - 21
             -> https://docs.tomorrow.io/reference/weather-forecast
 
             -> NOTE: JSON is widely used in Application Development (API's)
+
+
+Class - 22
+==========
+
+    -> Working With JSON Data i.e for Full Stack Apps Oriented
+
+    -> Python has provided "json" module to work with JSON Data i.e JSON Files 
+
+        -> Python's built-in json module allows you to serialize (convert Python objects into JSON) and 
+        deserialize (parse JSON back into Python objects).
+
+        -> Very commonly used in "Full Stack Applications" 
+
+    -> The main functionalities of the json module are:
+
+        -> json.dump() - Serializes a Python object to a JSON-formatted file (writes to a file pointer).
+
+        -> json.load()	Deserializes a JSON-formatted file to a Python object (reads from a file pointer).
+
+        -> json.dumps()	Serializes a Python object to a JSON-formatted string ("dump string").
+
+        -> json.loads()	Deserializes a JSON-formatted string to a Python object ("load string").
+
+    
+    ->  After executing 14_file_manage/app.py 
+        we can confirm data is being stored "Permanently"   
+
+
+Class - 23
+==========
+
+    -> Exception Handling 
+
+        -> Exception: It's an "Error", which might occur during the program execution 
+
+        -> By default when python encounters an Errors/Exceptions, 
+        it abruptly "STOPS" the program execution
+
+
+        -> To Change The Default behavior Of Exception Handling, 
+        and handle Exceptions Your Way, We Need Following 
+
+            -> try: used to keep the code, that will cause error 
+
+            -> except: used to keep the code, that should run when error occurs 
+
+            -> else: used to keep the code that should run, if No Exception was raised in try block
+
+            -> finally: used to keep the code that should run, whether an exception raised or not 
+
+            -> raise: used to manually trigger exceptions
+
+        
+        -> Earlier we worked with In built Exceptions provided as part of 
+        python standard library
+
+            -> https://docs.python.org/3/library/exceptions.html 
+
+        
+        -> But sometimes you need your "own custom errors" that describes a situation 
+        Specific to your program 
+
+        -> You create a custom exception by "defining a class" that inherits 
+        from Python’s built-in "Exception" class. 
+        This concept is connected to inheritance.
+
+        -> NOTE: programmers are encouraged to derive new exceptions from the Exception class
+
+        -> NOTE: All user-defined exceptions should also be derived from Exception class.
+
+            -> Syntax
+
+                class MyCustomError(Exception):
+                    pass 
